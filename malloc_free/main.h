@@ -6,3 +6,7 @@ char *str_concat(char *s1, char *s2);
 int **alloc_grid(int width, int height);
 void free_grid(int **grid, int height);
 char *argstostr(int ac, char **av);
+unsigned int count_words(char *str);
+char *copy_word(char *str, unsigned int start, unsigned int length);
+void free_words(char **words, unsigned int count);
+char **strtow(char *str);
