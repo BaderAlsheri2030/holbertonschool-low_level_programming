@@ -8,8 +8,7 @@
  * @owner: The dog's owner
  */
 struct dog
-{	
-	char *name;
+{	char *name;
 	float age;
 	char *owner;
 };
